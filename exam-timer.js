@@ -14,3 +14,4 @@ function startExamTimer() {
 }
 
 startExamTimer();
+console.log("Online Exam Timer Feature Successfully Implemented");
